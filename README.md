@@ -1,6 +1,6 @@
 # Hi, I'm Hamza
 
-Computer Engineering student at NTU Singapore (second major in Business). I build ML models, robots that drive themselves, and small AI tools.
+Computer Engineering student at NTU Singapore (second major in Business). I build ML models, and small AI tools.
 
 **Right now**
 - Training deep learning models to score tumour-infiltrating lymphocytes on pathology slides (URECA, NTU and A*STAR)
