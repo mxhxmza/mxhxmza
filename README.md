@@ -18,6 +18,6 @@ Computer Engineering student at NTU Singapore, second major in Business. I like 
 | [Restaurant Rush](https://github.com/Jeff-rey13/Restaurant-Rush-SC2002-Project) | Turn-based restaurant game, a four-person OOP project for NTU SC2002. I wrote the control module (the game loop) and the staff class hierarchy. | Java |
 | [Team-Allocation-Simulator](https://github.com/mxhxmza/Team-Allocation-Simulator) | Splits 6,000 students into 1,200 balanced teams in 0.075 s. There's a browser version too. | Python, JavaScript |
 
-**Tools I use most:** Python, C++, Java, TypeScript, PyTorch, FastAPI, React, ROS2, Linux, Git
+**Tools I use most:** Python, C++, PyTorch, ROS2, Linux, Verilog, Git
 
 **Find me:** [LinkedIn](https://linkedin.com/in/mxhamza) · [Portfolio](https://portfolio-website-hamza.netlify.app) · mohammed034@e.ntu.edu.sg
